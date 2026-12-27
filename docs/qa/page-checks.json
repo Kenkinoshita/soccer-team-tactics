@@ -1,0 +1,74 @@
+[
+  {
+    "articleLeft": 16,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 16,
+    "width": 320
+  },
+  {
+    "articleLeft": 16,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 16,
+    "width": 390
+  },
+  {
+    "articleLeft": 16,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 16,
+    "width": 639
+  },
+  {
+    "articleLeft": 24,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 24,
+    "width": 640
+  },
+  {
+    "articleLeft": 24,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 24,
+    "width": 768
+  },
+  {
+    "articleLeft": 24,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 24,
+    "width": 1023
+  },
+  {
+    "articleLeft": 272,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 272,
+    "width": 1024
+  },
+  {
+    "articleLeft": 272,
+    "bodyLayout": "flex",
+    "headingSize": "32px",
+    "overflow": 0,
+    "pickerLeft": 272,
+    "width": 1439
+  },
+  {
+    "articleLeft": 272,
+    "bodyLayout": "grid",
+    "headingSize": "40px",
+    "overflow": 0,
+    "pickerLeft": 272,
+    "width": 1440
+  }
+]

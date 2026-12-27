@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-27",
+  "desktop": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844
+  },
+  "tablet": {
+    "width": 768,
+    "height": 1024
+  },
+  "responsive": [
+    {
+      "articleLeft": 16,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 16,
+      "width": 320
+    },
+    {
+      "articleLeft": 16,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 16,
+      "width": 390
+    },
+    {
+      "articleLeft": 16,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 16,
+      "width": 639
+    },
+    {
+      "articleLeft": 24,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 24,
+      "width": 640
+    },
+    {
+      "articleLeft": 24,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 24,
+      "width": 768
+    },
+    {
+      "articleLeft": 24,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 24,
+      "width": 1023
+    },
+    {
+      "articleLeft": 272,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 272,
+      "width": 1024
+    },
+    {
+      "articleLeft": 272,
+      "bodyLayout": "flex",
+      "headingSize": "32px",
+      "overflow": 0,
+      "pickerLeft": 272,
+      "width": 1439
+    },
+    {
+      "articleLeft": 272,
+      "bodyLayout": "grid",
+      "headingSize": "40px",
+      "overflow": 0,
+      "pickerLeft": 272,
+      "width": 1440
+    }
+  ],
+  "boardResponsive": [
+    {
+      "boardColumns": "273px",
+      "forms": "239px",
+      "overflow": 0,
+      "sidebar": "relative",
+      "smallestControl": 44,
+      "width": 320,
+      "requested": 320
+    },
+    {
+      "boardColumns": "343px",
+      "forms": "309px",
+      "overflow": 0,
+      "sidebar": "relative",
+      "smallestControl": 44,
+      "width": 390,
+      "requested": 390
+    },
+    {
+      "boardColumns": "592px",
+      "forms": "269px 269px",
+      "overflow": 0,
+      "sidebar": "relative",
+      "smallestControl": 44,
+      "width": 639,
+      "requested": 639
+    },
+    {
+      "boardColumns": "577px",
+      "forms": "261.5px 261.5px",
+      "overflow": 0,
+      "sidebar": "relative",
+      "smallestControl": 44,
+      "width": 640,
+      "requested": 640
+    },
+    {
+      "boardColumns": "705px",
+      "forms": "325.5px 325.5px",
+      "overflow": 0,
+      "sidebar": "relative",
+      "smallestControl": 44,
+      "width": 768,
+      "requested": 768
+    },
+    {
+      "boardColumns": "800px",
+      "forms": "373px 373px",
+      "overflow": 0,
+      "sidebar": "relative",
+      "smallestControl": 44,
+      "width": 1023,
+      "requested": 1023
+    },
+    {
+      "boardColumns": "705px",
+      "forms": "325.5px 325.5px",
+      "overflow": 0,
+      "sidebar": "fixed",
+      "smallestControl": 44,
+      "width": 1024,
+      "requested": 1024
+    },
+    {
+      "boardColumns": "736px 360px",
+      "forms": "153px 153px",
+      "overflow": 0,
+      "sidebar": "fixed",
+      "smallestControl": 44,
+      "width": 1439,
+      "requested": 1439
+    },
+    {
+      "boardColumns": "737px 360px",
+      "forms": "153px 153px",
+      "overflow": 0,
+      "sidebar": "fixed",
+      "smallestControl": 44,
+      "width": 1440,
+      "requested": 1440
+    }
+  ],
+  "largeText": {
+    "width": 390,
+    "font": "32px",
+    "overflow": 0,
+    "brandHeight": 80,
+    "method": "temporary local fixture with root font-size 200%; production HTML unchanged"
+  },
+  "verified": [
+    "scene selection and back/forward",
+    "GIF pause and play",
+    "video playback with duration and no decode error",
+    "search returns eight SH scenes",
+    "mobile editor dialog",
+    "mobile image zoom dialog",
+    "visible keyboard focus",
+    "board template and formation",
+    "native pointer drag and undo"
+  ],
+  "fixed": [
+    "mobile category wrapping",
+    "dialog button wrapping and narrow icon targets",
+    "large-text brand reflow",
+    "44px minimum icon width and non-wrapping dialog buttons",
+    "large-text header wraps into rows rather than single-character columns"
+  ],
+  "consoleErrors": [],
+  "screenshots": [
+    "desktop.jpg",
+    "mobile.jpg",
+    "tablet.jpg",
+    "board-desktop.jpg",
+    "board-mobile.jpg",
+    "zoom-200.jpg",
+    "tbd-mobile.jpg"
+  ]
+}

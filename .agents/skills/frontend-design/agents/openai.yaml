@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design"
+  short_description: "プロジェクトのデザイン規約を読み、統一したUIと実表示による確認を行う"
+  default_prompt: "Use $frontend-design to update this project UI, read DESIGN.md, and verify desktop and mobile screenshots."
